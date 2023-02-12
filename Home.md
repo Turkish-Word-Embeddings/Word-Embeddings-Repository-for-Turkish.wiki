@@ -1,0 +1,1 @@
+This repository contains information and documentation regarding a senior project in Bogazici University.
