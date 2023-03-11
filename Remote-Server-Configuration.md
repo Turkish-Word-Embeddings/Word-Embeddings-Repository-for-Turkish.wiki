@@ -22,5 +22,4 @@ wget https://repo.anaconda.com/miniconda/Miniconda3-py39_23.1.0-1-Linux-x86_64.s
 bash <filename>
 ```
 You have to follow the instructions to complete the installation. You can capture the filename using `Miniconda*`. After installation, you have to restart the terminal and type `conda list` to make sure that it is successfully installed. You can activate the current environment with `conda activate` if it's not automatically activated. You can run `conda info --envs` to list all environments. The active environment is the one with an asterisk (*).
-
-
+* Using the `python` provided by `conda`, you can run the `py` scripts in the repository.
