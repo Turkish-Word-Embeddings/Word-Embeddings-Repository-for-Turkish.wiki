@@ -10,11 +10,17 @@ To run Python code on a remote server using Putty, follow these simple steps:
 ```bash
 git clone https://github.com/Turkish-Word-Embeddings/Word-Embeddings-Repository-for-Turkish.git 
 ```
-* Open the repository and create a folder called `corpus`. This folder will be ignored by the `.gitignore`. Open the folder and install `bounwebcorpus.txt` with the following commands.
+* Open the repository and create a folder called `corpus`. This folder will be ignored by the `.gitignore`. Open the folder and install `bounwebcorpus.txt` with the following commands:
 ```bash
 curl --remote-name-all https://tulap.cmpe.boun.edu.tr/repository/xmlui/bitstream/handle/20.500.12913/16{/bounwebcorpus.txt.zip}
 unzip bounwebcorpus.txt.zip
 rm bounwebcorpus.txt.zip
+```
+* Install `turkish-text-tokenized.txt` with the following commands:
+```bash
+wget https://github.com/onurgu/linguistic-features-in-turkish-word-representations/releases/download/v1.0/turkish-texts-tokenized.txt.part1.rar
+wget https://github.com/onurgu/linguistic-features-in-turkish-word-representations/releases/download/v1.0/turkish-texts-tokenized.txt.part2.rar
+unzip turkish*
 ```
 * Install Miniconda with Python 3.9 with the following command:
 ```
