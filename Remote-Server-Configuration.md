@@ -1,4 +1,4 @@
-## Introduction
+## Quick Start
 To train better word embedding models, we have to use huge datasets consisting of millions of words. In order to minimize the amount of time required for training, we decided to use a remote server. In this guide, we will be explaining the initial steps to start working on our project easily.
 
 Step-by-Step Guide:
