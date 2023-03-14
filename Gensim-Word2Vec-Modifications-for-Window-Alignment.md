@@ -57,3 +57,34 @@ def train_batch_sg(model, sentences, alpha, _work, compute_loss, window_alignmen
 ```python
 tally += train_batch_sg(self, sentences, alpha, work, self.compute_loss, self.window_alignment)
 ``` 
+
+* In `gensim.models.word2vec_inner.pyx`, update the training part of the `train_batch_sg` function as follows:
+```python
+with nogil:
+   for sent_idx in range(effective_sentences):
+       idx_start = c.sentence_idx[sent_idx]
+       idx_end = c.sentence_idx[sent_idx + 1]
+       # iterate over all words in the sentence
+       for i in range(idx_start, idx_end):
+          # centered context and left-aligned context
+          j = i - c.window + c.reduced_windows[i] 
+          # right-aligned context
+          if window_alignment == 1:
+              j = i
+          if j < idx_start:
+              j = idx_start
+          # centered context and right-aligned context
+          k = i + c.window + 1 - c.reduced_windows[i]
+          # left-aligned context
+          if window_alignment == -1:
+              k = i
+          if k > idx_end:
+              k = idx_end
+          for j in range(j, k):
+              if j == i:
+                  continue
+              if c.hs:
+                  w2v_fast_sentence_sg_hs(c.points[i], c.codes[i], c.codelens[i], c.syn0, c.syn1, c.size, c.indexes[j], c.alpha, c.work, c.words_lockf, c.words_lockf_len, c.compute_loss, &c.running_training_loss)
+              if c.negative:
+                  c.next_random = w2v_fast_sentence_sg_neg(c.negative, c.cum_table, c.cum_table_len, c.syn0, c.syn1neg, c.size, c.indexes[i], c.indexes[j], c.alpha, c.work, c.next_random, c.words_lockf, c.words_lockf_len, c.compute_loss, &c.running_training_loss)
+```
