@@ -88,3 +88,20 @@ with nogil:
               if c.negative:
                   c.next_random = w2v_fast_sentence_sg_neg(c.negative, c.cum_table, c.cum_table_len, c.syn0, c.syn1neg, c.size, c.indexes[i], c.indexes[j], c.alpha, c.work, c.next_random, c.words_lockf, c.words_lockf_len, c.compute_loss, &c.running_training_loss)
 ```
+* In `gensim/models/word2vec_inner.pxd`, create a new field called `window_alignment` for struct `Word2VecConfig`:
+```c
+cdef struct Word2VecConfig:
+    int hs, negative, sample, compute_loss, size, window, cbow_mean, workers, window_alignment
+```
+
+* Lastly, in `gensim/models/word2vec_inner.pyx` give the value of the `window_alignment` from `model` to `c`:
+```cython
+cdef init_w2v_config(Word2VecConfig *c, model, alpha, compute_loss, _work, _neu1=None):
+    c[0].hs = model.hs
+    c[0].negative = model.negative
+    c[0].sample = (model.sample != 0)
+    c[0].cbow_mean = model.cbow_mean
+    c[0].window = model.window
+    c[0].workers = model.workers
+    c[0].window_alignment = model.window_alignment
+```
