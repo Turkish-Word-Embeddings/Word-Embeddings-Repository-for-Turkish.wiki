@@ -3,6 +3,7 @@ Welcome to the official repository for the senior project _Word Embeddings Repos
 * [Models](https://github.com/Turkish-Word-Embeddings/Word-Embeddings-Repository-for-Turkish/wiki/Models)
 * [Analogy/Similarity Tasks](https://github.com/Turkish-Word-Embeddings/Word-Embeddings-Repository-for-Turkish/wiki/Tasks)
 * [Remote Server Configuration](https://github.com/Turkish-Word-Embeddings/Word-Embeddings-Repository-for-Turkish/wiki/Remote-Server-Configuration)
+* [Gensim Word2Vec Modifications for Window Alignment](https://github.com/Turkish-Word-Embeddings/Word-Embeddings-Repository-for-Turkish/wiki/Gensim-Word2Vec-Modifications-for-Window-Alignment)
 
 ## People
 * [Cahid Arda Öz](https://www.linkedin.com/in/cahid-arda/)
