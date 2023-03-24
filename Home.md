@@ -1,9 +1,20 @@
 ## Word Embeddings Repository for Turkish
 Welcome to the official repository for the senior project _Word Embeddings Repository for Turkish_ conducted by the Bogazici University Computer Engineering Department students. This repository serves as a comprehensive source of information and documentation related to the project, including research findings, data sets, and code implementations. Our team is committed to advancing the field of natural language processing by improving the quality of word embedding models for the Turkish language. We invite you to explore our repository and join us on this exciting journey towards better language understanding.
+
+### Introduction to Word Embeddins
 * [Models](https://github.com/Turkish-Word-Embeddings/Word-Embeddings-Repository-for-Turkish/wiki/Models)
 * [Analogy/Similarity Tasks](https://github.com/Turkish-Word-Embeddings/Word-Embeddings-Repository-for-Turkish/wiki/Tasks)
-* [Remote Server Configuration](https://github.com/Turkish-Word-Embeddings/Word-Embeddings-Repository-for-Turkish/wiki/Remote-Server-Configuration)
-* [Gensim Word2Vec Modifications for Window Alignment](https://github.com/Turkish-Word-Embeddings/Word-Embeddings-Repository-for-Turkish/wiki/Gensim-Word2Vec-Modifications-for-Window-Alignment)
+
+## How-to Guide
+* <b>Usage</b>
+   * [Prerequisites]()
+   * [Training]()
+   * [Intrinsic and Extrinsic Evaluation]()
+* <b>Miscellaneous</b>
+   * [Preprocess](https://github.com/Turkish-Word-Embeddings/Word-Embeddings-Repository-for-Turkish/wiki/Preprocess)
+   * [Remote Server Configuration](https://github.com/Turkish-Word-Embeddings/Word-Embeddings-Repository-for-Turkish/wiki/Remote-Server-Configuration)
+   * [Gensim Word2Vec Modifications for Window Alignment](https://github.com/Turkish-Word-Embeddings/Word-Embeddings-Repository-for-Turkish/wiki/Gensim-Word2Vec-Modifications-for-Window-Alignment)
+   * [Documentation of Experimental Results]()
 
 ## People
 * [Cahid Arda Öz](https://www.linkedin.com/in/cahid-arda/)
