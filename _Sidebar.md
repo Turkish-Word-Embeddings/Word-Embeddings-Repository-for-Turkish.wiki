@@ -8,7 +8,7 @@
 * [Training](https://github.com/Turkish-Word-Embeddings/Word-Embeddings-Repository-for-Turkish/wiki#training)
    * [Word2Vec](https://github.com/Turkish-Word-Embeddings/Word-Embeddings-Repository-for-Turkish/wiki/Word2Vec-Training)
    * [GloVe]()
-   * [FastText]()
+   * [FastText](https://github.com/Turkish-Word-Embeddings/Word-Embeddings-Repository-for-Turkish/wiki/FastText-Training)
    * [ELMo]()
    * [BERT]()
 * [Misc](https://github.com/Turkish-Word-Embeddings/Word-Embeddings-Repository-for-Turkish/wiki#miscellaneous)
