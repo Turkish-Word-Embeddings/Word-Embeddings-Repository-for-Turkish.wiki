@@ -19,6 +19,7 @@ You can run the `.py` script as follows:
 ```bash
 python fasttext/fasttext.py -i "corpus/bounwebcorpus.txt" --emb 300 -ep 5 --neg 10 -o "fasttext.model"
 ```
+For different training algorithms, please refer to [Word2Vec Training](https://github.com/Turkish-Word-Embeddings/Word-Embeddings-Repository-for-Turkish/wiki/Word2Vec-Training).
 ### References:
 1. https://fasttext.cc/docs/en/faqs.html#content
 2. https://radimrehurek.com/gensim/models/fasttext.html
