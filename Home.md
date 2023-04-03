@@ -5,16 +5,20 @@ Welcome to the official repository for the senior project _Word Embeddings Repos
 * [Models](https://github.com/Turkish-Word-Embeddings/Word-Embeddings-Repository-for-Turkish/wiki/Models)
 * [Analogy/Similarity Tasks](https://github.com/Turkish-Word-Embeddings/Word-Embeddings-Repository-for-Turkish/wiki/Tasks)
 
-## How-to Guide
-* <b>Usage</b>
-   * [Prerequisites]()
-   * [Training]()
-   * [Intrinsic and Extrinsic Evaluation]()
-* <b>Miscellaneous</b>
+## Implementation
+* [Prerequisites]()
+* [Intrinsic and Extrinsic Evaluation]()
+
+## Training
+   * [Word2Vec](https://github.com/Turkish-Word-Embeddings/Word-Embeddings-Repository-for-Turkish/wiki/Word2Vec-Training)
+   * [GloVe]()
+   * [FastText]()
+   * [ELMo]()
+   * [BERT]()
+## Miscellaneous
    * [Preprocess](https://github.com/Turkish-Word-Embeddings/Word-Embeddings-Repository-for-Turkish/wiki/Preprocess)
    * [Remote Server Configuration](https://github.com/Turkish-Word-Embeddings/Word-Embeddings-Repository-for-Turkish/wiki/Remote-Server-Configuration)
    * [Gensim Word2Vec Modifications for Window Alignment](https://github.com/Turkish-Word-Embeddings/Word-Embeddings-Repository-for-Turkish/wiki/Gensim-Word2Vec-Modifications-for-Window-Alignment)
-   * [Documentation of Experimental Results]()
 
 ## People
 * [Cahid Arda Öz](https://www.linkedin.com/in/cahid-arda/)
