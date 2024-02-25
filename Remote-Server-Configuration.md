@@ -17,7 +17,7 @@ git clone https://github.com/Turkish-Word-Embeddings/Word-Embeddings-Repository-
 
 4. Open the repository and create a folder called corpus. This folder will be ignored by the `.gitignore`. Open the folder and install `bounwebcorpus.txt` with the following commands:
 ```bash
-curl --remote-name-all https://tulap.cmpe.boun.edu.tr/repository/xmlui/bitstream/handle/20.500.12913/16{/bounwebcorpus.txt.zip}
+curl https://tulap.cmpe.boun.edu.tr/server/api/core/bitstreams/150f2e37-1dd3-4229-a37e-111f8a365edf/content --output bounwebcorpus.txt.zip
 unzip bounwebcorpus.txt.zip
 rm bounwebcorpus.txt.zip
 ```
