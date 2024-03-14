@@ -15,6 +15,7 @@ Welcome to the official repository for the senior project _Word Embeddings Repos
    * [FastText]()
    * [ELMo]()
    * [BERT]()
+   * [BERT with X2Static](https://github.com/Turkish-Word-Embeddings/Word-Embeddings-Repository-for-Turkish/wiki/X2Static-Training)
 ## Miscellaneous
    * [Preprocess](https://github.com/Turkish-Word-Embeddings/Word-Embeddings-Repository-for-Turkish/wiki/Preprocess)
    * [Remote Server Configuration](https://github.com/Turkish-Word-Embeddings/Word-Embeddings-Repository-for-Turkish/wiki/Remote-Server-Configuration)
