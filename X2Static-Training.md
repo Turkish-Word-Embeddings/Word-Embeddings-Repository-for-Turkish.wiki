@@ -4,7 +4,7 @@ This meant that our script had to work end-to-end. It would load the data, clone
 
 Following is the script we used in the end:
 
-
+```
 #!/bin/bash
 #SBATCH --container-image ghcr.io\#bouncmpe/cuda-python3
 #SBATCH --gpus=2
@@ -85,3 +85,4 @@ python3 sentiment.py -w dc_bert -d 2 -s 30
 python3 sentiment.py -w dc_bert -d 3 -hs 196 -s 7
 python3 sentiment.py -w dc_bert -d 3 -hs 196 -s 24
 python3 sentiment.py -w dc_bert -d 3 -hs 196 -s 30
+```
