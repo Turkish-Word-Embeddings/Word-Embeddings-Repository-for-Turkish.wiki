@@ -11,6 +11,7 @@
    * [FastText](https://github.com/Turkish-Word-Embeddings/Word-Embeddings-Repository-for-Turkish/wiki/FastText-Training)
    * [ELMo]()
    * [BERT]()
+   * [BERT with X2Static](https://github.com/Turkish-Word-Embeddings/Word-Embeddings-Repository-for-Turkish/wiki/X2Static-Training)
 * [Misc](https://github.com/Turkish-Word-Embeddings/Word-Embeddings-Repository-for-Turkish/wiki#miscellaneous)
    * [Preprocess](https://github.com/Turkish-Word-Embeddings/Word-Embeddings-Repository-for-Turkish/wiki/Preprocess)
    * [Remote Server Configuration](https://github.com/Turkish-Word-Embeddings/Word-Embeddings-Repository-for-Turkish/wiki/Remote-Server-Configuration)
