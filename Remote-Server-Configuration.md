@@ -22,9 +22,9 @@ unzip bounwebcorpus.txt.zip
 rm bounwebcorpus.txt.zip
 ```
 
-5. To install `turkish-text-tokenized.txt`, we have two options. You can download the `rar` files from [here](https://github.com/onurgu/linguistic-features-in-turkish-word-representations/releases) and then unrar them. Unfortunately, we don't have unrar command or any equivalent in our remote server. You can use a Python script to unrar them. Alternatively, you can directly download the txt version from [here](https://drive.google.com/drive/folders/1UG6Q-aYlKo8uV0lQtLRCXo0SRmzKoT8K):
+5. To install `turkish-text-tokenized.txt`, we have two options. You can download the `rar` files from [here](https://github.com/onurgu/linguistic-features-in-turkish-word-representations/releases) and then unrar them. Unfortunately, we don't have unrar command or any equivalent in our remote server. You can use a Python script to unrar them. Alternatively, you can directly download the txt version from [here](https://drive.google.com/file/d/1PTytZ7yGIl9QvxRxCsfWLlHycU4z1_Vp/view?usp=drive_link):
 ```bash
-gdown https://drive.google.com/uc?id=1kycl-FUpKbWpxptTWw0CYkQs4huboD9L
+gdown 1PTytZ7yGIl9QvxRxCsfWLlHycU4z1_Vp
 ```
 
 6. Install Miniconda with Python 3.9 with the following command:
